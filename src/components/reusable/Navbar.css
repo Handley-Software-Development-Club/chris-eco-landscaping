@@ -1,0 +1,43 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    height: 60px;
+    width: calc(100vw - 200px);
+    left: 100px;
+    top: 30px;
+    background-color: rgba(249, 250, 243, 0.2);
+    border-radius: var(--large-radius);
+    z-index: 999;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-width: 1px;
+    border-style: solid;
+    border-color: var(--primary);
+}
+
+.navbar a {
+    display: flex;
+    align-items: center;
+    color: var(--primary);
+    text-decoration: none;
+    height: 100%;
+    padding: 0 30px;
+    transition-duration: var(--transition-duration);
+}
+
+.navbar a:hover {
+    opacity: 0.8;
+}
+
+.navbar a:active {
+    opacity: 0.5;
+}
+
+.navbar .business-name {
+    position: absolute;
+    left: 20px;
+    color: var(--primary);
+    font-size: 20px;
+}

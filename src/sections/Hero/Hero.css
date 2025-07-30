@@ -1,0 +1,39 @@
+.hero {
+    display: flex;
+    align-items: center;
+}
+
+.hero .info-container {
+    position: relative;
+    z-index: 3;
+    width: 40%;
+}
+
+.hero h1 {
+    margin: 0;
+}
+
+.hero .hero-image {
+    top: 0;
+    left: 0;
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    object-position: 0 20%;
+    z-index: 1;
+}
+
+.hero .hero-image-overlay {
+    top: 0;
+    left: 0;
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    z-index: 2;
+    background: linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.82),
+        rgba(0, 0, 0, 0.38)
+    );
+}
