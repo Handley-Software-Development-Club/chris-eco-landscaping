@@ -1,3 +1,7 @@
+* {
+    scroll-behavior: smooth;
+}
+
 :root {
     --primary: #f9faf3;
     --secondary: #384837;
@@ -15,6 +19,7 @@
 body {
     margin: 0;
     padding: 0;
+    overflow-x: hidden;
 }
 
 h1 {
@@ -23,22 +28,29 @@ h1 {
     font-weight: 600;
     color: var(--primary);
     line-height: 100%;
+    margin: 0;
 }
 
 h2 {
     font-size: 70px;
     color: var(--primary);
+    margin: 0;
 }
 
 h3 {
     font-size: 60px;
     font-weight: normal;
     color: var(--primary);
+    margin: 0;
 }
 
 p {
     font-size: 28px;
     color: var(--light-text-primary);
+}
+
+.secondary-header {
+    color: var(--secondary);
 }
 
 .secondary-text {

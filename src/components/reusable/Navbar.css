@@ -7,14 +7,14 @@
     width: calc(100vw - 200px);
     left: 100px;
     top: 30px;
-    background-color: rgba(249, 250, 243, 0.2);
+    background-color: rgba(0, 0, 0, 0.4);
     border-radius: var(--large-radius);
     z-index: 999;
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
     border-width: 1px;
     border-style: solid;
-    border-color: var(--primary);
+    border-color: black;
 }
 
 .navbar a {
