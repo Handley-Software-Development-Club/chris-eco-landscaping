@@ -10,6 +10,9 @@ export default function Navbar() {
             <a href="#about" draggable="false">
                 About
             </a>
+            <a href="#services" draggable="false">
+                Services
+            </a>
             <a href="#projects" draggable="false">
                 Projects
             </a>

@@ -1,0 +1,29 @@
+/* .service-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+} */
+
+.services {
+    padding: 100px 0;
+}
+
+.services h1 {
+    margin-left: 100px;
+    margin-bottom: 50px;
+}
+
+.service-container {
+    display: flex;
+    overflow-x: scroll;
+
+    gap: 30px;
+    padding: 0 100px;
+
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.service-container::-webkit-scrollbar {
+    display: none;
+}

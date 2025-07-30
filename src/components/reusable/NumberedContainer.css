@@ -22,4 +22,5 @@
 .numbered-container .number p {
     font-weight: bold;
     font-size: 32px;
+    color: var(--primary);
 }
