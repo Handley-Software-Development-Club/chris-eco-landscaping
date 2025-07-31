@@ -1,22 +1,48 @@
+import { useState } from 'react';
 import './Navbar.css';
 
 export default function Navbar() {
+    const [isOpen, setIsOpen] = useState(false);
+
+    const toggleMenu = () => {
+        setIsOpen(!isOpen);
+    };
+
     return (
-        <nav className="navbar">
+        <nav className={`navbar ${isOpen ? 'open' : ''}`}>
             <p className="business-name">RTA Landscapign</p>
-            <a href="#home" draggable="false">
+
+            <div className="hamburger" onClick={toggleMenu}>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <a href="#home" draggable="false" onClick={() => setIsOpen(false)}>
                 Home
             </a>
-            <a href="#about" draggable="false">
+            <a href="#about" draggable="false" onClick={() => setIsOpen(false)}>
                 About
             </a>
-            <a href="#services" draggable="false">
+            <a
+                href="#services"
+                draggable="false"
+                onClick={() => setIsOpen(false)}
+            >
                 Services
             </a>
-            <a href="#projects" draggable="false">
+            <a
+                href="#projects"
+                draggable="false"
+                onClick={() => setIsOpen(false)}
+            >
                 Projects
             </a>
-            <a href="#contact" draggable="false">
+            <a
+                href="#contact"
+                draggable="false"
+                onClick={() => setIsOpen(false)}
+            >
                 Contact
             </a>
         </nav>
