@@ -16,6 +16,10 @@
     font-family: 'Figtree', 'Poppins', system-ui, sans-serif;
 }
 
+textarea {
+    font-family: 'Figtree', 'Poppins', system-ui, sans-serif;
+}
+
 body {
     margin: 0;
     padding: 0;

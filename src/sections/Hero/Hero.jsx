@@ -15,7 +15,17 @@ export default function Hero() {
                     <span className="regular">Landscaping</span>
                 </h1>
                 <p>The dependable, consistent lawncare you deserve</p>
-                <Button text="Get started" type="" style={{ marginTop: 20 }} />
+                <Button
+                    text="Get started"
+                    type=""
+                    style={{ marginTop: 20 }}
+                    onClick={() => {
+                        const el = document.getElementById('contact');
+                        if (el) {
+                            el.scrollIntoView({ behavior: 'smooth' });
+                        }
+                    }}
+                />
             </div>
         </section>
     );
