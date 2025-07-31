@@ -5,6 +5,7 @@
     overflow: hidden;
     height: 560px;
     border-radius: var(--large-radius);
+    cursor: default;
 }
 
 .service-card.open {
