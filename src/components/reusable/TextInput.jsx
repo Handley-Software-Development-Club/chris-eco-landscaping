@@ -7,6 +7,7 @@ const TextInput = ({
     style,
     multiline = false,
     type = 'text',
+    name,
 }) => {
     if (multiline) {
         return (
@@ -16,6 +17,7 @@ const TextInput = ({
                 value={value}
                 onChange={(e) => setValue(e.target.value)}
                 rows={4}
+                name={name}
             />
         );
     }
@@ -28,6 +30,7 @@ const TextInput = ({
             value={value}
             onChange={(e) => setValue(e.target.value)}
             style={style}
+            name={name}
         />
     );
 };

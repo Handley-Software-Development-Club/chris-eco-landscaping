@@ -79,3 +79,30 @@ section.secondary {
 .regular {
     font-weight: normal;
 }
+
+@media (max-width: 740px) {
+    h1 {
+        font-size: 50px;
+        line-height: 90%;
+    }
+
+    h2 {
+        font-size: 40px;
+    }
+
+    h3 {
+        font-size: 40px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    button {
+        font-size: 18px !important;
+    }
+
+    section {
+        padding: 50px;
+    }
+}

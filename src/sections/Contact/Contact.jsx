@@ -114,18 +114,21 @@ export default function Contact() {
                         placeholder="Name"
                         value={name}
                         setValue={setName}
+                        name="name"
                     />
                     <TextInput
                         placeholder="Email"
                         value={email}
                         setValue={setEmail}
                         type="email"
+                        name="email"
                     />
                     <TextInput
                         placeholder="Describe your issue"
                         value={description}
                         setValue={setDescription}
                         multiline={true}
+                        name="description"
                     />
                     <Button
                         text="Send"
