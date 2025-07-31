@@ -24,3 +24,48 @@
     font-size: 32px;
     color: var(--primary);
 }
+
+@media (max-width: 410px) {
+    .numbered-container .number {
+        height: 60px;
+        width: 60px;
+    }
+
+    .numbered-container .number p {
+        font-size: 26px;
+    }
+
+    .numbered-container .header-bar h3 {
+        font-size: 35px;
+    }
+}
+
+@media (max-width: 362px) {
+    .numbered-container .number {
+        height: 50px;
+        width: 50px;
+    }
+
+    .numbered-container .number p {
+        font-size: 22px;
+    }
+
+    .numbered-container .header-bar h3 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 330px) {
+    .numbered-container .number {
+        height: 40px;
+        width: 40px;
+    }
+
+    .numbered-container .number p {
+        font-size: 20px;
+    }
+
+    .numbered-container .header-bar h3 {
+        font-size: 30px;
+    }
+}
