@@ -6,11 +6,11 @@
 .hero .info-container {
     position: relative;
     z-index: 3;
-    width: 40%;
 }
 
 .hero h1 {
     margin: 0;
+    width: 40%;
 }
 
 .hero .hero-image {
@@ -36,4 +36,10 @@
         rgba(0, 0, 0, 0.82),
         rgba(0, 0, 0, 0.38)
     );
+}
+
+@media (max-width: 380px) {
+    h1 {
+        font-size: 40px;
+    }
 }
