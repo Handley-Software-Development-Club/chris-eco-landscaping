@@ -8,10 +8,23 @@ export default function BeforeAfter({ beforeImage, afterImage }) {
     const [isDragging, setIsDragging] = useState(false);
 
     useEffect(() => {
-        const handleMouseMove = (e) => {
-            if (!isDragging || !containerRef.current) return;
+        const isMobile =
+            typeof window !== 'undefined' &&
+            window.matchMedia('(pointer: coarse)').matches;
+
+        if (isDragging && isMobile) {
+            document.body.classList.add('no-scroll');
+        } else {
+            document.body.classList.remove('no-scroll');
+        }
+        return () => document.body.classList.remove('no-scroll');
+    }, [isDragging]);
+
+    useEffect(() => {
+        const handlePointerMove = (clientX) => {
+            if (!containerRef.current) return;
             const rect = containerRef.current.getBoundingClientRect();
-            const offsetX = e.clientX - rect.left;
+            const offsetX = clientX - rect.left;
             const newPercent = Math.max(
                 0,
                 Math.min((offsetX / rect.width) * 100, 100)
@@ -19,16 +32,36 @@ export default function BeforeAfter({ beforeImage, afterImage }) {
             setSliderPosition(newPercent);
         };
 
+        const onMouseMove = (e) => {
+            if (isDragging) handlePointerMove(e.clientX);
+        };
+        const onTouchMove = (e) => {
+            e.preventDefault();
+            if (isDragging && e.touches.length > 0) {
+                handlePointerMove(e.touches[0].clientX);
+            }
+        };
+
         const stopDragging = () => setIsDragging(false);
 
         if (isDragging) {
-            window.addEventListener('mousemove', handleMouseMove);
+            window.addEventListener('mousemove', onMouseMove);
+            window.addEventListener('touchmove', onTouchMove, {
+                passive: false,
+            });
             window.addEventListener('mouseup', stopDragging);
+            window.addEventListener('touchend', stopDragging);
+            window.addEventListener('touchcancel', stopDragging);
         }
 
         return () => {
-            window.removeEventListener('mousemove', handleMouseMove);
+            window.removeEventListener('mousemove', onMouseMove);
+            window.removeEventListener('touchmove', onTouchMove, {
+                passive: false,
+            });
             window.removeEventListener('mouseup', stopDragging);
+            window.removeEventListener('touchend', stopDragging);
+            window.removeEventListener('touchcancel', stopDragging);
         };
     }, [isDragging]);
 
@@ -57,6 +90,10 @@ export default function BeforeAfter({ beforeImage, afterImage }) {
                 className="slider-handle"
                 style={{ left: `${sliderPosition}%` }}
                 onMouseDown={() => setIsDragging(true)}
+                onTouchStart={(e) => {
+                    e.preventDefault(); // prevent scrolling while dragging
+                    setIsDragging(true);
+                }}
             >
                 <div className="handle-line" />
                 <div className="handle-icon">

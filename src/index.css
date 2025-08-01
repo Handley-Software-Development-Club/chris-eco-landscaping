@@ -26,6 +26,11 @@ body {
     overflow-x: hidden;
 }
 
+body.no-scroll {
+    overflow: hidden;
+    touch-action: none;
+}
+
 h1 {
     text-align: start;
     font-size: 90px;
