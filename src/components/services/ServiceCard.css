@@ -70,3 +70,48 @@
         rgba(0, 0, 0, 0.38)
     );
 }
+
+@media (max-width: 740px) {
+    .service-card.open {
+        min-width: 400px;
+    }
+
+    .service-card.open .service-info h2 {
+        font-size: 50px;
+    }
+
+    .service-card .service-info p {
+        width: 360px;
+    }
+}
+
+@media (max-width: 630px) {
+    .service-card.open {
+        min-width: 300px;
+        height: 500px;
+    }
+
+    .service-card.open .service-info h2 {
+        font-size: 50px;
+    }
+
+    .service-card .service-info p {
+        width: 260px;
+    }
+}
+
+@media (max-width: 450px) {
+    .service-card.open {
+        min-width: 250px;
+        height: 350px;
+    }
+
+    .service-card.open .service-info h2 {
+        font-size: 30px;
+    }
+
+    .service-card .service-info p {
+        width: 210px;
+        font-size: 16px;
+    }
+}
