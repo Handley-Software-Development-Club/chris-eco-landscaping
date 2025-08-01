@@ -15,12 +15,13 @@
 
 .hero .hero-image {
     top: 0;
-    left: 0;
+    right: 0;
     position: absolute;
+    object-position: center;
     width: 100vw;
     height: 100vh;
     object-fit: cover;
-    object-position: 0 20%;
+    object-position: center;
     z-index: 1;
 }
 
