@@ -42,7 +42,9 @@ export default function BeforeAfter({ beforeImage, afterImage }) {
 
             <div
                 className="after-wrapper"
-                style={{ width: `${sliderPosition}%` }}
+                style={{
+                    clipPath: `inset(0 ${100 - sliderPosition}% 0 0)`, // left clip
+                }}
             >
                 <img
                     src={beforeImage}

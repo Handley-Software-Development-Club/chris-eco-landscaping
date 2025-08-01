@@ -49,7 +49,12 @@ export default function Projects() {
                 {projects.map((project, i) => (
                     <NumberedContainer
                         number={i + 1}
-                        style={{ marginTop: 50, flex: 'none' }}
+                        style={{
+                            marginTop: 50,
+                            flex: 'none',
+                            width: '100%',
+                            maxWidth: 600,
+                        }}
                     >
                         <BeforeAfter
                             beforeImage={project.beforeImage}
