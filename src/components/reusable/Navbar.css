@@ -1,0 +1,120 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    height: 60px;
+    width: calc(100vw - 200px);
+    left: 100px;
+    top: 30px;
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: var(--large-radius);
+    z-index: 999;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-width: 1px;
+    border-style: solid;
+    border-color: black;
+}
+
+.navbar a {
+    display: flex;
+    align-items: center;
+    color: var(--primary);
+    text-decoration: none;
+    height: 100%;
+    padding: 0 30px;
+    transition-duration: var(--transition-duration);
+}
+
+.navbar a:hover {
+    opacity: 0.8;
+}
+
+.navbar a:active {
+    opacity: 0.5;
+}
+
+.navbar .business-name {
+    position: absolute;
+    left: 20px;
+    color: var(--primary);
+    font-size: 20px;
+}
+
+@media (max-width: 1130px) {
+    .navbar a {
+        padding: 0 10px;
+    }
+}
+
+/* Hamburger icon styles */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    z-index: 1000;
+}
+
+.hamburger span {
+    height: 3px;
+    width: 25px;
+    background: var(--primary);
+    margin: 4px 0;
+    transition: 0.3s ease;
+    border-radius: 10px;
+}
+
+.navbar.open .hamburger span:nth-child(1) {
+    transform: rotate(45deg) translate(8px, 8px);
+}
+
+.navbar.open .hamburger span:nth-child(2) {
+    opacity: 0;
+}
+
+.navbar.open .hamburger span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -8px);
+}
+
+/* Mobile styles */
+@media (max-width: 950px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        height: auto;
+        padding-top: 60px;
+        width: calc(100vw - 60px);
+        left: 30px;
+    }
+
+    .hamburger {
+        display: flex;
+        top: 0;
+        justify-content: center;
+        align-items: center;
+        right: 0;
+        width: 60px;
+        height: 60px;
+    }
+
+    .navbar a {
+        display: none;
+        width: calc(100% - 40px);
+        padding: 15px 20px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .navbar.open a {
+        display: block;
+    }
+
+    .navbar .business-name {
+        position: absolute;
+        left: 20px;
+        top: 0px;
+    }
+}

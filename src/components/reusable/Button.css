@@ -1,0 +1,33 @@
+.button {
+    background-color: var(--primary);
+    font-size: 20px;
+    padding: 14px 22px;
+    border-radius: var(--small-radius);
+    color: var(--secondary);
+    transition-duration: var(--transition-duration);
+    cursor: pointer;
+    border-width: 0px;
+}
+
+.button:hover {
+    opacity: 0.8;
+    scale: 1.04;
+}
+
+.button:active {
+    opacity: 0.5;
+    scale: 1;
+}
+
+.button.outline {
+    background-color: transparent;
+    border-width: 1px;
+    border-style: solid;
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.button.outline:hover {
+    background-color: var(--primary);
+    color: var(--secondary);
+}

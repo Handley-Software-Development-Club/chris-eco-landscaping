@@ -1,0 +1,16 @@
+.about h1 {
+    margin-bottom: 50px;
+}
+
+.about-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+@media (max-width: 740px) {
+    .about h1 {
+        margin-top: 100px;
+    }
+}

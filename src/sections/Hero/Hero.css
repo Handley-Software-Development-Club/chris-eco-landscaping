@@ -1,0 +1,46 @@
+.hero {
+    display: flex;
+    align-items: center;
+}
+
+.hero .info-container {
+    position: relative;
+    z-index: 3;
+}
+
+.hero h1 {
+    margin: 0;
+    width: 40%;
+}
+
+.hero .hero-image {
+    top: 0;
+    right: 0;
+    position: absolute;
+    object-position: center;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    object-position: center;
+    z-index: 1;
+}
+
+.hero .hero-image-overlay {
+    top: 0;
+    left: 0;
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    z-index: 2;
+    background: linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.82),
+        rgba(0, 0, 0, 0.38)
+    );
+}
+
+@media (max-width: 380px) {
+    h1 {
+        font-size: 40px;
+    }
+}

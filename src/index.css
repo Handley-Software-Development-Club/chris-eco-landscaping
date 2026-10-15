@@ -1,0 +1,113 @@
+* {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primary: #f9faf3;
+    --secondary: #384837;
+    --light-text-primary: #dedede;
+    --light-text-secondary: #758874;
+
+    --small-radius: 14px;
+    --large-radius: 20px;
+
+    --transition-duration: 0.2s;
+
+    font-family: 'Figtree', 'Poppins', system-ui, sans-serif;
+}
+
+textarea {
+    font-family: 'Figtree', 'Poppins', system-ui, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+body.no-scroll {
+    overflow: hidden;
+    touch-action: none;
+}
+
+h1 {
+    text-align: start;
+    font-size: 90px;
+    font-weight: 600;
+    color: var(--primary);
+    line-height: 100%;
+    margin: 0;
+}
+
+h2 {
+    font-size: 70px;
+    color: var(--primary);
+    margin: 0;
+}
+
+h3 {
+    font-size: 60px;
+    font-weight: normal;
+    color: var(--primary);
+    margin: 0;
+}
+
+p {
+    font-size: 28px;
+    color: var(--light-text-primary);
+}
+
+.secondary-header {
+    color: var(--secondary);
+}
+
+.secondary-text {
+    color: var(--light-text-secondary);
+}
+
+section {
+    background-color: var(--primary);
+    min-height: calc(100vh - 200px);
+    width: 100fr;
+    padding: 100px;
+}
+
+section.secondary {
+    background-color: var(--secondary);
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.regular {
+    font-weight: normal;
+}
+
+@media (max-width: 740px) {
+    h1 {
+        font-size: 50px;
+        line-height: 90%;
+    }
+
+    h2 {
+        font-size: 40px;
+    }
+
+    h3 {
+        font-size: 40px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    button {
+        font-size: 18px !important;
+    }
+
+    section {
+        padding: 50px;
+    }
+}
