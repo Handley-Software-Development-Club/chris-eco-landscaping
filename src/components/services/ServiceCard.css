@@ -1,15 +1,15 @@
 .service-card {
     position: relative;
-    min-width: 260px;
+    min-width: 300px;
     transition-duration: 0.5s;
     overflow: hidden;
-    height: 560px;
+    height: 640px;
     border-radius: var(--large-radius);
     cursor: default;
 }
 
 .service-card.open {
-    min-width: 500px;
+    min-width: 700px;
 }
 
 .service-card img {
@@ -48,8 +48,11 @@
     max-height: 0;
     overflow: hidden;
     opacity: 0;
-    transition: max-height 1s ease, opacity 1s ease, padding-top 1s ease;
-    width: 460px;
+    transition:
+        max-height 1s ease,
+        opacity 1s ease,
+        padding-top 1s ease;
+    width: 660px;
     padding-top: 0px;
 }
 

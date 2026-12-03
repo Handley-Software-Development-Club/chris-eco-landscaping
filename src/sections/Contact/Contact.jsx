@@ -1,5 +1,5 @@
 import './Contact.css';
-import image from '../../assets/contact-image.jpg';
+import image from '../../assets/contact-image.jpeg';
 import TextInput from '../../components/reusable/TextInput';
 import { useState } from 'react';
 import { IconPhone } from '@tabler/icons-react';
@@ -57,6 +57,8 @@ export default function Contact() {
             hour12: true,
         });
 
+        // TODO: update emailjs to use Chris Eco Landscaping's email & template
+
         emailjs
             .send(
                 'service_ohkfdra',
@@ -67,7 +69,7 @@ export default function Contact() {
                     message: description,
                     email,
                 },
-                'VGJm_IUSqMN8aN5xB'
+                'VGJm_IUSqMN8aN5xB',
             )
             .then(() => {
                 setModalMessage('Your message was sent successfully!');
@@ -76,7 +78,7 @@ export default function Contact() {
             })
             .catch(() => {
                 setModalMessage(
-                    'Failed to send your message. Please try again.'
+                    'Failed to send your message. Please try again.',
                 );
                 setSuccess(false);
                 setModalOpen(true);
@@ -96,20 +98,33 @@ export default function Contact() {
                     <h1>Contact us</h1>
                     <div className="phone-container">
                         <IconPhone color="#dedede" />
-                        <p>(540) 877-4640</p>
+                        <p>(540) 877-5043</p>
                     </div>
                     <Button
                         text="Email us &rarr;"
                         type="outline"
-                        style={{ width: 'fit-content' }}
+                        style={{ width: 'fit-content', marginTop: 10 }}
                         onClick={() => {
+                            // TODO: update email
                             window.open(
-                                `https://mail.google.com/mail/u/0/?view=cm&fs=1&to=rtalandscaping23@gmail.com&su=RTA Landscaping`
+                                `https://mail.google.com/mail/u/0/?view=cm&fs=1&to=chrisgranados60@gmail.com&su=Contact - Chris Eco Landscaping`,
                             );
                         }}
                     />
                 </div>
                 <div className="inputs-container">
+                    <p
+                        style={{
+                            marginTop: 50,
+                            marginBottom: 20,
+                            fontSize: 18,
+                            marginRight: 100,
+                        }}
+                    >
+                        Serving <strong>Winchester, VA</strong> and surrounding
+                        areas. Contact us for <strong>free estimates</strong> or
+                        questions. We'll get back to you as soon as possible.
+                    </p>
                     <TextInput
                         placeholder="Name"
                         value={name}

@@ -10,7 +10,7 @@ export default function Navbar() {
 
     return (
         <nav className={`navbar ${isOpen ? 'open' : ''}`}>
-            <p className="business-name">RTA Landscaping</p>
+            <p className="business-name">Chris Eco Landscaping</p>
 
             <div className="hamburger" onClick={toggleMenu}>
                 <span></span>

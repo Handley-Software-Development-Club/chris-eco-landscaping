@@ -10,9 +10,11 @@ export default function App() {
     return (
         <>
             <Navbar />
+            {/* TODO: update background image */}
             <Hero />
             <About />
             <Services />
+            {/* TODO: add before/after images */}
             <Projects />
             <Contact />
         </>
