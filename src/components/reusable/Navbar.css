@@ -17,6 +17,11 @@
     border-color: black;
 }
 
+.navbar .logo {
+    height: 50px;
+    padding: 10px;
+}
+
 .navbar a {
     display: flex;
     align-items: center;
@@ -36,15 +41,30 @@
 }
 
 .navbar .business-name {
+    display: flex;
+    align-items: center;
+    gap: 10px;
     position: absolute;
-    left: 20px;
-    color: var(--primary);
-    font-size: 20px;
+    left: 10px;
 }
 
-@media (max-width: 1130px) {
+.navbar .business-name p {
+    margin: 0;
+    font-size: 20px;
+    color: var(--primary);
+}
+
+@media (max-width: 1320px) {
     .navbar a {
         padding: 0 10px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .navbar {
+        justify-content: end;
+        box-sizing: border-box;
+        padding-right: 20px;
     }
 }
 
@@ -113,8 +133,24 @@
     }
 
     .navbar .business-name {
+        display: flex;
+        align-items: center;
+        gap: 10px;
         position: absolute;
-        left: 20px;
-        top: 0px;
+        left: 10px;
+        top: 0;
+        bottom: 0;
+    }
+}
+
+@media (max-width: 425px) {
+    .navbar .logo {
+        display: none;
+    }
+}
+
+@media (max-width: 330px) {
+    .navbar .business-name {
+        display: none;
     }
 }

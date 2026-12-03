@@ -10,7 +10,15 @@ export default function Navbar() {
 
     return (
         <nav className={`navbar ${isOpen ? 'open' : ''}`}>
-            <p className="business-name">Chris Eco Landscaping</p>
+            <div className="business-name">
+                <img
+                    className="logo"
+                    src="/logo.png"
+                    alt="Chris Eco Landscaping Logo"
+                />
+
+                <p>Chris Eco Landscaping</p>
+            </div>
 
             <div className="hamburger" onClick={toggleMenu}>
                 <span></span>
